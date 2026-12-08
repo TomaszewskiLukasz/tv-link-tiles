@@ -18,8 +18,8 @@ preview before installing.
 
 1. Install the **Downloader** app (by AFTVnews) from the store and allow it to install apps
    from unknown sources when the system asks.
-2. In Downloader, enter the code **CODE** (or the address
-   `https://github.com/YOUR_USER/tv-link-tiles/releases/latest/download/LinkGenerator.apk`),
+2. In Downloader, enter the code **7203260** (or the address
+   `https://github.com/TomaszewskiLukasz/tv-link-tiles/releases/latest/download/LinkGenerator.apk`),
    download the file and tap **Install**.
    In Projectivy you can also enter the code under *Settings → Install 3rd party apps → Custom URL*.
 3. Open **Link Generator**.
